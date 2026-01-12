@@ -1,0 +1,11 @@
+C:\Users\user\source\repos\TP-Archivos\TP-Archivos\bin\Debug\TP-Archivos.exe.config
+C:\Users\user\source\repos\TP-Archivos\TP-Archivos\bin\Debug\TP-Archivos.exe
+C:\Users\user\source\repos\TP-Archivos\TP-Archivos\bin\Debug\TP-Archivos.pdb
+C:\Users\user\source\repos\TP-Archivos\TP-Archivos\obj\Debug\TP-Archivos.csproj.AssemblyReference.cache
+C:\Users\user\source\repos\TP-Archivos\TP-Archivos\obj\Debug\TP_Archivos.Form1.resources
+C:\Users\user\source\repos\TP-Archivos\TP-Archivos\obj\Debug\TP_Archivos.Properties.Resources.resources
+C:\Users\user\source\repos\TP-Archivos\TP-Archivos\obj\Debug\TP-Archivos.csproj.GenerateResource.cache
+C:\Users\user\source\repos\TP-Archivos\TP-Archivos\obj\Debug\TP-Archivos.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\TP-Archivos\TP-Archivos\obj\Debug\TP-Archivos.exe
+C:\Users\user\source\repos\TP-Archivos\TP-Archivos\obj\Debug\TP-Archivos.pdb
+C:\Users\user\source\repos\TP-Archivos\TP-Archivos\obj\Debug\TP-Archivos.exe.config
